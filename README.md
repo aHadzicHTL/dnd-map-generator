@@ -15,6 +15,12 @@ This project addresses this by providing an offline-first generator that automat
 
 ---
 
+## Demo Video
+
+https://github.com/user-attachments/assets/e5501798-c91c-440b-82f0-eca5aa605e1f
+
+---
+
 ## What (Features)
 
 ### Procedural World Generation
